@@ -1,4 +1,6 @@
-## Hi there 👋
+### Hi there 👋
+
+- [NVIDIA DLI: Fundamentals of Deep Learning Certificate](https://learn.nvidia.com/certificates?id=eWkK07gXTw2mVVtwBy2Qig)
 
 <!--
 **JulieLin0104/JulieLin0104** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
